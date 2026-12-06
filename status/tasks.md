@@ -1,0 +1,4 @@
+# Fabricated task records
+DONE: TASK-123
+WAITING: TASK-456
+FAILED: TASK-789
